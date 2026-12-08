@@ -1,0 +1,17 @@
+执行说明：
+该搬运工作站使用isaac sim6.0来制作；
+所有文件放在主目录pick_place_project下再执行；
+pick_place_project.usd是场景资产，pick_place_done.py是控制逻辑，main是程序入口；
+解压进入该资产文件夹，终端执行~/isaac-sim-standalone-6.0.0-linux-x86_64/python.sh main.py；
+~/isaac-sim-standalone-6.0.0-linux-x86_64/是本人isaac sim的主程序包路径；
+
+
+
+逻辑说明：
+该工作站基于搬运抓取仿真，利用点位抓取和放置，
+工件抓取关节和工具相对位姿是利用坐标变换保持,
+到达抓取点停留数秒，到达放置点停留数秒，
+到达抓取点相机动态多方位采集RGB图像以及语义标注并且采集生成照片25张。
+
+
+
